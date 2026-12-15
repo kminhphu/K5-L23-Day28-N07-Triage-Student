@@ -1,11 +1,14 @@
 # Thành viên và phân công · Day 28
 
-- Tên nhóm
-- Mã nhóm dùng cho evalkit và giao diện
+- Tên nhóm: **Nhóm 07 (N07)**
+- Mã nhóm dùng cho evalkit và giao diện: `N07`
 
 | Họ và tên | MSSV | Vai trò | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| Kiều Xuân Bắc | 2A202603317 | P1 · Trưởng đánh giá | Dẫn T2–T3: chạy `evalkit`, hoàn thành `ket-qua/metrics_repro.md`, `ket-qua/slices.md`, tính Recall có trọng số; phân loại 10 episode (11–20) & phản biện chéo ≥ 5 episode |
+| Vũ Gia Khang | 2A202604069 | P2 · Trưởng phân loại | Dẫn T4: chia mẫu 40 episode, hợp nhất & kiểm xung đột `ket-qua/triage.json`, đối chiếu `ket-qua/sample40.json`; phân loại 10 episode (21–30) & phản biện chéo ≥ 5 episode |
+| Khưu Minh Phú | 2A202603337 | P3 + P5 · Trưởng sửa nhãn kiêm Điều phối | Dẫn T5 & điều phối cả buổi: kiểm bằng chứng LiDAR và xuất `ket-qua/fixes.csv` (≤ 30 thao tác), quản lý Git/bảo mật dữ liệu, push tag `fixes-d28` và `nop-d28`; phân loại 10 episode (1–10) & phản biện chéo ≥ 5 episode |
+| Vũ Văn Thắng | 2A202603239 | P4 · Trưởng báo cáo | Dẫn T6: tổng hợp `report/team/group_report.md`, `ket-qua/decision.md`, thiết kế `ket-qua/present.pdf` (5 slide); phân loại 10 episode (31–40) & phản biện chéo ≥ 5 episode |
 
 | Mã | Vai trò | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
